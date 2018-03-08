@@ -1,1 +1,1 @@
-Welcome to the tiqri-mentoring-platform wiki!
+Welcome to the mentoring-platform wiki!
